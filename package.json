@@ -1,0 +1,16 @@
+{
+  "name": "dogalgaz-takip",
+  "version": "1.0.0",
+  "description": "Doğalgaz sayaç ve fatura takibi",
+  "author": "Doğalgaz Takip",
+  "main": "main.js",
+  "scripts": { "dist": "electron-builder --win portable" },
+  "devDependencies": { "electron": "^31.0.0", "electron-builder": "^24.13.3" },
+  "build": {
+    "appId": "com.benim.dogalgaztakip",
+    "productName": "Dogalgaz Takip",
+    "files": ["main.js", "www/**", "icon.png"],
+    "win": { "target": "portable", "icon": "icon.png" },
+    "portable": { "artifactName": "Dogalgaz-Takip.exe" }
+  }
+}
